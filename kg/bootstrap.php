@@ -116,7 +116,7 @@ BizCity_KG_Notebook_Bridge_File_Logger::init();
 // Brain's (BIZCITY_TWIN_AI_DIR), never relative to this folder.
 foreach ( array(
 	'journal/bootstrap.php'              => array( 'BIZCITY_JOURNAL_LOADED', 'core.journal.bootstrap' ),
-	'sheet/bootstrap.php'                => array( 'BIZCITY_SHEET_LOADED', 'core.sheet.bootstrap' ),
+	// [2026-12-12 10:31 PM Johnny Chu - Chu Hoàng Anh] CORE-REDUCTION — core/sheet no longer loaded (owner: not needed, extra load).
 	'vault/includes/vault/bootstrap.php' => array( 'BIZCITY_VAULT_SERVER_LOADED', 'core.vault.server_bootstrap' ),
 ) as $_bizcity_core_rel => $_bizcity_core_meta ) {
 	if ( defined( $_bizcity_core_meta[0] ) || ! defined( 'BIZCITY_TWIN_AI_DIR' ) ) {
